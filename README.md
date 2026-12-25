@@ -17,7 +17,7 @@ A simple Minecraft launcher written in Python.
 
 ## Running from source code
 ```
-python Qlauncher.py
+Qlauncher.exe
 ```
 
 ---
