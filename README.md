@@ -1,5 +1,24 @@
 # Qlauncher
-This is a launcher, a program used to launch Minecraft is free, but this is 
-**not the official Minecraft — it's a copy.**
-If you'd like to learn more, my other projects will be available for you too.
-![Qlauncher]([ссылка](https://img.pixelvault.dev/proj_0agbj9kml4kr/img_mcqapx99x26e.jpg))
+
+Простой лаунчер для Minecraft, написанный на Python.
+
+## Возможности
+- Выбор версии игры
+- Ввод ника
+- Загрузочный экран
+- Звуки
+- Интерфейс на английском языке
+
+## Как запустить
+1. Скачайте `Qlauncher.exe`.
+2. Создайте рядом с ним папку `build`.
+3. Положите в неё свои файлы игры.
+4. Запустите `Qlauncher.exe`.
+
+## Запуск из исходного кода
+```
+python Qlauncher.py
+```
+
+---
+Это неофициальный проект, он не связан с Mojang и Microsoft.
