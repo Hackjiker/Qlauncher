@@ -1,24 +1,24 @@
 # Qlauncher
 
-Простой лаунчер для Minecraft, написанный на Python.
+A simple Minecraft launcher written in Python.
 
-## Возможности
-- Выбор версии игры
-- Ввод ника
-- Загрузочный экран
-- Звуки
-- Интерфейс на английском языке
+## Features
+- Game version selection
+- Username input
+- Loading screen
+- Sounds
+- English-language interface
 
-## Как запустить
-1. Скачайте `Qlauncher.exe`.
-2. Создайте рядом с ним папку `build`.
-3. Положите в неё свои файлы игры.
-4. Запустите `Qlauncher.exe`.
+## How to run
+1. Download `Qlauncher.exe`.
+2. Create a folder named `build` in the same directory.
+3. Place your game files inside that folder.
+4. Run `Qlauncher.exe`.
 
-## Запуск из исходного кода
+## Running from source code
 ```
 python Qlauncher.py
 ```
 
 ---
-Это неофициальный проект, он не связан с Mojang и Microsoft.
+This is an unofficial project; it is not affiliated with Mojang or Microsoft.
