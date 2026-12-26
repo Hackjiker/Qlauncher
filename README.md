@@ -8,12 +8,12 @@ A simple Minecraft launcher written in Python.
 - Loading screen
 - Sounds
 - English-language interface
-
+- 
 ## How to run
-1. Download `Qlauncher.exe`.
-2. Create a folder named `build` in the same directory.
-3. Place your game files inside that folder.
-4. Run `Qlauncher.exe`.
+
+1. Go to the [Releases]([https://github.com](https://github.com/Hackjiker/Qlauncher/releases) page and download the latest `.zip` archive.
+2. Extract the archive to any folder.
+3. Run `Qlauncher.exe`.
 
 ## Running from source code
 ```
