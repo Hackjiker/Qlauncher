@@ -11,7 +11,7 @@ A simple Minecraft launcher written in Python.
 - 
 ## How to run
 
-1. Go to the [Releases]([https://github.com](https://github.com/Hackjiker/Qlauncher/releases) page and download the latest `.zip` archive.
+1. Go to the [Releases]([ Here ](https://github.com/Hackjiker/Qlauncher/releases)) page and download the latest `.zip` archive.
 2. Extract the archive to any folder.
 3. Run `Qlauncher.exe`.
 
